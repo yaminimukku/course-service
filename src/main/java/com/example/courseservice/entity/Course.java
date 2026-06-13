@@ -1,0 +1,10 @@
+
+package com.example.courseservice.entity;
+import jakarta.persistence.*;import lombok.*;
+@Entity @Data @NoArgsConstructor @AllArgsConstructor @Builder
+public class Course{
+@Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long id;
+@Column(nullable=false) private String title;
+private String description;
+private String instructor;
+}
